@@ -87,7 +87,14 @@ body.dark-mode a {
 </style>
 </head>
 
-  <hr>
+      <button type="button" onclick="toggleDarkMode(this)">Switch to dark mode</button>
+
+<script>
+function toggleDarkMode(button) {
+  const isDark = document.body.classList.toggle("dark-mode");
+  button.textContent = isDark ? "Switch to light mode" : "Switch to dark mode";
+}
+</script>
    <p class="ex1">
     <!table of contents>
     <table>
@@ -111,14 +118,7 @@ body.dark-mode a {
       </tr>
     </table>
     
-    <button type="button" onclick="toggleDarkMode(this)">Switch to dark mode</button>
 
-<script>
-function toggleDarkMode(button) {
-  const isDark = document.body.classList.toggle("dark-mode");
-  button.textContent = isDark ? "Switch to light mode" : "Switch to dark mode";
-}
-</script>
     <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 <style>
