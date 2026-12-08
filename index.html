@@ -86,6 +86,18 @@ body.dark-mode a {
   }
 </style>
 </head>
+  <style>
+    .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+</style>
+
+<div class="grid-container">
+    <img src="ISS Photo.jpg" alt="ISS Photo">
+    <p>This text is arranged next to the image using Grid layout.</p>
+</div>
 
       <button type="button" onclick="toggleDarkMode(this)">Switch to dark mode</button>
 
@@ -123,7 +135,7 @@ function toggleDarkMode(button) {
     </table>
     
 
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 <style>
   .mySlides {display:"none;}
