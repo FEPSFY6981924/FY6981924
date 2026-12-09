@@ -15,10 +15,11 @@
 <head>
 <style>
   .UOS grid {
-           display: grid;
-  /* Automatically fits as many 200px+ columns as will fit in the row */
-  grid-template-columns: repeat(auto-fit, minmax(1fr));
-  gap: 16px;
+        display: grid;
+        width: 100%;  
+        grid-template-columns: auto;
+        gap: 10px;
+        grid-auto-rows: 1fr;
   }
 body {
   padding: 25px;
@@ -97,7 +98,7 @@ body.dark-mode a {
     .grid-container {
         /* display: grid;
         width: 100%;  
-        grid-template-columns: auto auto auto auto;
+        grid-template-columns: auto;
         gap: 10px;
         grid-auto-rows: 1fr; */
 
