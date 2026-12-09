@@ -2,8 +2,9 @@
 <!DOCTYPE html>
 <html>
 <head>
-<img src="WebBanner2026.png" alt="Uni of Surrey Banner" height= "300" width = "1200">
-
+  <div class = "UOS grid">
+    <img src="WebBanner2026.png" alt="Uni of Surrey Banner" height= "300" width = "1200">
+  </div>
 
   <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
   <h2>Student URN: 6981924</h2>
@@ -13,6 +14,12 @@
 </head>
 <head>
 <style>
+  .UOS grid {
+           display: grid;
+  /* Automatically fits as many 200px+ columns as will fit in the row */
+  grid-template-columns: repeat(auto-fit, minmax(1fr));
+  gap: 16px;
+  }
 body {
   padding: 25px;
   background-color: white;
